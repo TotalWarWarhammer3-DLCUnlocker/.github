@@ -8,7 +8,7 @@
 
 - **Version 5.0.0.5** – Tool files and folders
 
-👉 [Download the Latest Release]()
+👉 [Download the Latest Release](https://github.com/TotalWarWarhammer3-DLCUnlocker/.github/releases/)
 
 ---
 
